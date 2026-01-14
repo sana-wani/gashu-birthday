@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Gashu ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    background: #ffe6f0; /* soft pink background */
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    color: #b30059; /* deeper pink for headings */
+}
+
+.fade {
+    animation: fade 2s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fade {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.button {
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #ffb3d9;
+    border: 2px solid #ff66b3;
+    color: #800040;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+.story {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+.heart {
+    position: fixed;
+    top: -10px;
+    color: #ff4da6;
+    animation: fall 6s linear infinite;
+    font-size: 18px;
+}
+
+@keyframes fall {
+    to {transform: translateY(110vh);}
+}
+</style>
+</head>
+
+<body>
+
+<section>
+<h1 class="fade">Hi Gashu ❤️</h1>
+<p class="fade">Today is 19 January… but this is not just a birthday. 19 Jan is a special day for me. As my cutie pie, my khargosh, my love was born. I know for you it's just a normal day nothing special but for me it is.</p>
+<p class="fade">Scroll down, this page is from my heart 💖</p>
+
+<button class="button" onclick="playMusic()">Tap to start the music 🎵</button>
+</section>
+
+<section>
+<div class="story">
+<h2>Our Story</h2>
+
+<p>Do you remember that night when we first talked on the phone? When you said <b>“KBC mai aapka swagat hai”</b> and made me smile without even trying? That was the first time your voice felt like home.</p>
+
+<p>The first time we met face to face… those chats, those eyes, that moment. I knew you were someone special.</p>
+
+<p>And that crazy washroom moment when we almost got caught… silly, risky, unforgettable. That’s us. Real. Messy. Alive.</p>
+</div>
+</section>
+
+<section>
+<div class="story">
+<h2>What I Love About You</h2>
+<p>The best thing I love about you, Tazim, is you being real you. In a world full of fake people, you stayed honest, raw, and true. That’s rare. That’s why you matter so much to me.</p>
+
+<p>Sana loves you a lot, Tazim. I always feel like I’m missing you when we’re apart. Every little thing reminds me of you, and it makes me smile without even thinking. ❤️</p>
+</div>
+</section>
+
+<section>
+<div class="story">
+<h2>My Honest Heart</h2>
+<p>Sometimes I get scared, scared of losing you, not because you would go, but because you’ve become my world. My days are brighter with you, my nights warmer. You mean more to me than I can ever put into words.</p>
+<p>You are not perfect, and neither am I, but together we feel just right. I love you for everything you are and everything you make me feel. 💕</p>
+</div>
+</section>
+
+<section>
+<button class="button" onclick="showSurprise()">Tap to see what you mean to me 💌</button>
+<p id="surprise" style="display:none; margin-top:30px; font-size:18px;">
+Gashu… you make my ordinary days brighter. Your smile changes my mood. Your presence changes my world. You are perfect for me, and I can’t imagine life without you. ❤️ I LOVE YOU 
+</p>
+</section>
+
+<section>
+<h1>🎂 Happy Birthday Tazim 🎂</h1>
+<p>May this year give you happiness, success, peace… and someone who always stands beside you. That someone is me Sana. May every step you take be guided by Allah, and may your heart always be filled with faith and joy. Happy Birthday, Gashu.” ❤️</p>
+</section>
+
+<iframe id="music" width="0" height="0"
+src=""
+allow="autoplay"></iframe>
+
+<script>
+function playMusic() {
+document.getElementById("music").src =
+"https://www.youtube.com/embed/0v5w7x8n3EY?autoplay=1";
+}
+
+function showSurprise() {
+document.getElementById("surprise").style.display = "block";
+}
+
+for(let i=0;i<25;i++){
+let h = document.createElement("div");
+h.innerHTML="❤";
+h.className="heart";
+h.style.left=Math.random()*100+"vw";
+h.style.animationDuration=3+Math.random()*5+"s";
+document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
